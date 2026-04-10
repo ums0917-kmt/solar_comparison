@@ -160,8 +160,8 @@
   <div class="ctrl-row">
     <span class="ctrl-label">💴 売電方式</span>
     <div class="seg-ctrl">
-      <button class="seg-btn active fit-active" id="btn-fit"  onclick="setSellMode('fit')">FIT売電（16円/kWh）</button>
-      <button class="seg-btn"                   id="btn-self" onclick="setSellMode('nonfit')">非FIT（6円/kWh）</button>
+      <button class="seg-btn active fit-active" id="btn-fit"  onclick="setSellMode('fit')">FIT売電（15円/kWh）</button>
+      <button class="seg-btn"                   id="btn-self" onclick="setSellMode('nonfit')">非FIT（8円/kWh）</button>
     </div>
   </div>
 
@@ -271,8 +271,8 @@
 <script>
 // ===== CONSTANTS =====
 const PRICE_BUY   = 31;
-const SELL_FIT    = 16;
-const SELL_NONFIT = 6;
+const SELL_FIT    = 15;
+const SELL_NONFIT = 8;
 const SOLAR_HOURS = 1150;
 
 // ===== 月別係数 =====
@@ -459,7 +459,7 @@ function updateEvUI(){
 
 function updateHdrTags(){
   document.getElementById('hdr-mode-tag').innerHTML =
-    sellMode==='fit' ? 'FIT売電 <span>16円/kWh</span>' : '非FIT売電 <span>6円/kWh</span>';
+    sellMode==='fit' ? 'FIT売電 <span>15円/kWh</span>' : '非FIT売電 <span>8円/kWh</span>';
   document.getElementById('hdr-occ-tag').textContent =
     occupancy==='away' ? '昼間不在' : '昼間在室';
 }
